@@ -71,8 +71,4 @@
   <a href="https://leetcode.com/u/_Varun_C/"><img src="https://leetcard.jacoblin.cool/_Varun_C?theme=dark&font=Inter&ext=heatmap&colors=12111d,1a1828,f5f3ff,c4b5fd,8b5cf6,a78bfa,8b5cf6,ef4444" width="500" alt="LeetCode stats" /></a>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
-</p>
-
 <p align="center"><a href="mailto:varunc.cbe@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's collaborate — open to Embedded Systems, IoT, AI/ML and Web Development projects" /></a></p>
