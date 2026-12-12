@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0b14"/><stop offset="1" stop-color="#0f0e1b"/></linearGradient>
+<linearGradient id="arc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d5dfc"/><stop offset=".5" stop-color="#c4b5fd"/><stop offset="1" stop-color="#6d5dfc"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7c6cff" stop-opacity=".55"/><stop offset="1" stop-color="#7c6cff" stop-opacity="0"/></radialGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b7cff" stop-opacity=".7"/><stop offset="1" stop-color="#8b7cff" stop-opacity="0"/></linearGradient>
+<filter id="b"><feGaussianBlur stdDeviation="6"/></filter>
+<clipPath id="type"><rect x="61" y="248" height="34" width="0"><animate attributeName="width" values="0;502;502;0" keyTimes="0;.45;.85;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+<style>
+.m{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+.s{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+.in{opacity:0;animation:up .9s ease-out forwards}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.d1{animation-delay:.2s}.d2{animation-delay:.5s}.d3{animation-delay:.8s}
+.blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.pulse{animation:pu 2.4s ease-in-out infinite;transform-origin:950px 210px}@keyframes pu{0%,100%{opacity:.6}50%{opacity:1}}
+</style>
+</defs>
+<rect width="1200" height="320" rx="14" fill="url(#bg)"/><rect x=".5" y=".5" width="1199" height="319" rx="14" fill="none" stroke="#2a2840"/>
+<text x="40" y="44" class="m" font-size="18" fill="#c9c6e8">&gt;_  varun_c.exe <tspan class="blink" fill="#a78bfa">▍</tspan></text>
+<text x="1160" y="44" class="m" font-size="15" fill="#9d9ab8" text-anchor="end">[ Embedded ]   [ IoT ]   [ AI/ML ]   [ Web ]</text>
+<line x1="40" y1="66" x2="1160" y2="66" stroke="#24223a"/>
+<!-- arc + waves -->
+<circle cx="950" cy="230" r="140" fill="url(#glow)" class="pulse"/>
+<path d="M830 230 A120 120 0 0 1 1070 230" fill="none" stroke="url(#arc)" stroke-width="4" filter="url(#b)" class="pulse"/>
+<path d="M830 230 A120 120 0 0 1 1070 230" fill="none" stroke="url(#arc)" stroke-width="2.5"/>
+<g fill="none" stroke="url(#fade)" stroke-width="1.2">
+<path d="M620 300 Q760 220 880 260 T1200 230"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M620 300 Q760 220 880 260 T1200 230;M620 300 Q760 250 880 230 T1200 250;M620 300 Q760 220 880 260 T1200 230"/></path>
+<path d="M600 315 Q770 240 900 275 T1200 250"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M600 315 Q770 240 900 275 T1200 250;M600 315 Q770 265 900 250 T1200 270;M600 315 Q770 240 900 275 T1200 250"/></path>
+<path d="M580 330 Q780 260 920 290 T1200 270"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M580 330 Q780 260 920 290 T1200 270;M580 330 Q780 285 920 268 T1200 290;M580 330 Q780 260 920 290 T1200 270"/></path>
+<path d="M560 345 Q790 280 940 305 T1200 290" stroke-opacity=".5"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M560 345 Q790 280 940 305 T1200 290;M560 345 Q790 300 940 285 T1200 305;M560 345 Q790 280 940 305 T1200 290"/></path>
+</g>
+<!-- text -->
+<g class="in"><text x="60" y="118" class="m" font-size="22" fill="#d6d3f0">Hello, I'm</text></g>
+<g class="in d1"><text x="56" y="192" class="s" font-size="76" font-weight="800" fill="#f5f3ff" letter-spacing="2">VARUN C</text></g>
+<g class="in d2"><text x="60" y="232" class="s" font-size="24" fill="#c9c6e8">Electronics &amp; Communication Engineer</text></g>
+<text x="61" y="272" class="m" font-size="19" fill="#e4e1ff" clip-path="url(#type)" textLength="500" lengthAdjust="spacingAndGlyphs">Engineering ideas into real-world systems...</text>
+<rect x="61" y="254" width="3" height="24" fill="#8b5cf6" class="blink"><animate attributeName="x" values="61;563;563;61" keyTimes="0;.45;.85;1" dur="7s" repeatCount="indefinite"/></rect>
+</svg>

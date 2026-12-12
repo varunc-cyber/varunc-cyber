@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient>
+<style>.sp{animation:sp 3s ease-in-out infinite;transform-origin:52px 124px}@keyframes sp{50%{transform:scale(1.25) rotate(20deg)}}.ar{animation:ar 1.6s ease-in-out infinite}@keyframes ar{50%{transform:translateX(5px)}}</style></defs>
+<rect width="1200" height="170" rx="12" fill="#0e0d18"/>
+<g fill="none" stroke="url(#w)" stroke-width="1.4">
+<path d="M0 60 Q150 20 300 55 T600 45 T900 50 T1200 40"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 60 Q150 20 300 55 T600 45 T900 50 T1200 40;M0 50 Q150 80 300 45 T600 60 T900 35 T1200 55;M0 60 Q150 20 300 55 T600 45 T900 50 T1200 40"/></path>
+<path d="M0 65 Q150 35 300 60 T600 52 T900 58 T1200 48" stroke-opacity=".5"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 65 Q150 35 300 60 T600 52 T900 58 T1200 48;M0 55 Q150 75 300 50 T600 64 T900 42 T1200 60;M0 65 Q150 35 300 60 T600 52 T900 58 T1200 48"/></path>
+</g>
+<circle r="2.5" fill="#e9e6ff"><animateMotion dur="6s" repeatCount="indefinite" path="M0 60 Q150 20 300 55 T600 45 T900 50 T1200 40"/></circle>
+<path class="sp" d="M52 108 Q54 122 68 124 Q54 126 52 140 Q50 126 36 124 Q50 122 52 108Z" fill="#a78bfa"/>
+<text x="86" y="133" font-size="24" font-weight="600" fill="#f5f3ff">Let's Collaborate!</text>
+<line x1="318" y1="110" x2="318" y2="140" stroke="#3a3756"/>
+<text x="350" y="131" font-size="17" fill="#c4c0e0">Open to projects in Embedded Systems, IoT, AI/ML and Web Development.</text>
+<rect x="1088" y="108" width="72" height="32" rx="16" fill="none" stroke="#a78bfa" stroke-width="1.6"/>
+<text x="1110" y="131" font-size="20" fill="#c4b5fd" class="ar">→</text>
+</svg>

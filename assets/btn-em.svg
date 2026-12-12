@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 37" width="120" height="37" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+<style>.b{animation:g 3s ease-in-out infinite}@keyframes g{50%{stroke:#a78bfa}}</style>
+<rect x="7" y="2" width="106" height="33" rx="16.5" fill="#16142a" stroke="#4b4370" stroke-width="1.2" class="b"/>
+<g transform="translate(37.0 18.5)"><rect x="-7" y="-5" width="14" height="10" rx="1.5" fill="none" stroke="#c4b5fd" stroke-width="1.6"/><path d="M-6 -4 L0 1 L6 -4" fill="none" stroke="#c4b5fd" stroke-width="1.6"/></g>
+<text x="52.0" y="23.5" font-size="13.5" font-weight="600" fill="#e9e6ff">Email</text></svg>

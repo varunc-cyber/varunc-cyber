@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90">
+<defs>
+<filter id="n" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="u" x1="0" x2="1"><stop offset="0" stop-color="#fb923c" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/></linearGradient>
+<linearGradient id="base" x1="0" x2="1"><stop offset="0" stop-color="#fb923c"/><stop offset=".6" stop-color="#fb923c" stop-opacity=".25"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/></linearGradient>
+<clipPath id="s1"><rect x="0" y="28" width="1200" height="12"/></clipPath>
+<clipPath id="s2"><rect x="0" y="46" width="1200" height="10"/></clipPath>
+<style>
+.t{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif;font-size:40px;font-weight:900;letter-spacing:4px}
+.m{fill:#f8f7ff}
+.r{fill:#ff2bd6;opacity:0;mix-blend-mode:screen;animation:gr 4s steps(1) infinite 0.0s}
+.c{fill:#00e5ff;opacity:0;mix-blend-mode:screen;animation:gc 4s steps(1) infinite 0.0s}
+.sl{fill:#f8f7ff;opacity:0;animation:gs 4s steps(1) infinite 0.0s}
+@keyframes gr{0%,86%,100%{opacity:0;transform:none}88%{opacity:.9;transform:translate(-4px,0)}91%{opacity:.9;transform:translate(3px,1px)}94%{opacity:.7;transform:translate(-2px,-1px)}}
+@keyframes gc{0%,86%,100%{opacity:0;transform:none}88%{opacity:.9;transform:translate(4px,0)}91%{opacity:.9;transform:translate(-3px,-1px)}94%{opacity:.7;transform:translate(2px,1px)}}
+@keyframes gs{0%,88%,100%{opacity:0;transform:none}89%{opacity:1;transform:translateX(10px)}92%{opacity:1;transform:translateX(-8px)}}
+.fl{animation:fl 4s infinite 0.0s}@keyframes fl{0%,85%,100%{opacity:1}87%{opacity:.4}89%{opacity:1}93%{opacity:.6}}
+.in{animation:in 1s ease-out both}@keyframes in{from{opacity:0;transform:translateX(-20px)}to{opacity:1;transform:none}}
+</style></defs>
+<g class="in"><g class="fl">
+<g fill="#fb923c" filter="url(#n)" opacity=".55"><text x="24" y="58" class="t">OTHER REPOS</text></g>
+<g class="m"><text x="24" y="58" class="t">OTHER REPOS</text></g>
+</g>
+<g class="r"><text x="24" y="58" class="t">OTHER REPOS</text></g><g class="c"><text x="24" y="58" class="t">OTHER REPOS</text></g>
+<g class="sl" clip-path="url(#s1)"><text x="24" y="58" class="t">OTHER REPOS</text></g><g class="sl" clip-path="url(#s2)" style="animation-delay:calc(0.0s + .1s)"><text x="24" y="58" class="t">OTHER REPOS</text></g>
+</g>
+<rect x="24" y="74" width="1150" height="2" rx="1" fill="url(#base)"/>
+<rect x="24" y="73" width="180" height="4" rx="2" fill="url(#u)" filter="url(#n)"><animate attributeName="x" values="-180;1180" dur="3.5s" begin="0.0s" repeatCount="indefinite"/></rect>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" width="380" height="160" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient>
+<style>.f{animation:fl 3s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-5px)}}.a{animation:ar 1.6s ease-in-out infinite}@keyframes ar{50%{transform:translateX(4px)}}</style></defs>
+<rect x="1" y="1" width="378" height="158" rx="12" fill="#12111d" stroke="#2f2c48"/>
+<rect x="40" y="157" width="120" height="2" fill="url(#g)"><animate attributeName="x" values="-120;380" dur="3.5s" repeatCount="indefinite"/></rect>
+<g class="f"><rect x="36" y="52" width="48" height="32" rx="3" fill="none" stroke="#a5b4fc" stroke-width="3"/><path d="M28 92 H92" stroke="#a5b4fc" stroke-width="3" stroke-linecap="round"/></g>
+<text x="118" y="48" font-size="19" font-weight="600" fill="#f5f3ff">Work @ Eaze HRMS</text>
+<text x="118" y="74" font-size="13" fill="#b4b0d0">Reports module for employee</text>
+<text x="118" y="92" font-size="13" fill="#b4b0d0">and payroll reporting.</text>
+
+<rect x="118" y="112" width="67" height="24" rx="12" fill="none" stroke="#4b4766"/><text x="151.5" y="128" text-anchor="middle" font-size="12" fill="#d6d3f0">Angular</text><rect x="193" y="112" width="88" height="24" rx="12" fill="none" stroke="#4b4766"/><text x="237.0" y="128" text-anchor="middle" font-size="12" fill="#d6d3f0">TypeScript</text><rect x="289" y="112" width="46" height="24" rx="12" fill="none" stroke="#4b4766"/><text x="312.0" y="128" text-anchor="middle" font-size="12" fill="#d6d3f0">HTML</text>
+<text x="352" y="130" font-size="18" fill="#c4b5fd" class="a">→</text>
+</svg>

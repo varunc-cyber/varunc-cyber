@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 145 37" width="145" height="37" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+<style>.b{animation:g 3s ease-in-out infinite}@keyframes g{50%{stroke:#a78bfa}}</style>
+<rect x="7" y="2" width="131" height="33" rx="16.5" fill="#16142a" stroke="#4b4370" stroke-width="1.2" class="b"/>
+<g transform="translate(38.1 18.5)"><path d="M3 -6 L-4 1 L1 6 M-4 1 H5" fill="none" stroke="#c4b5fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="53.1" y="23.5" font-size="13.5" font-weight="600" fill="#e9e6ff">LeetCode</text></svg>
