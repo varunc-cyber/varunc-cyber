@@ -11,9 +11,9 @@
 <p align="left"><img src="assets/h-proj.svg" width="85%" alt="Projects" /></p>
 
 <p align="center">
-  <a href="https://github.com/varunc-cyber"><img src="assets/card-water.svg" width="49%" alt="Smart Water Purifier" /></a>
+  <a href="https://github.com/varunc-cyber/Smart-Water-Purifier"><img src="assets/card-water.svg" width="49%" alt="Smart Water Purifier" /></a>
   <a href="https://github.com/varunc-cyber/GestureX-Smart-Glove"><img src="assets/card-glove.svg" width="49%" alt="GestureX" /></a>
-  <a href="https://github.com/varunc-cyber"><img src="assets/card-health.svg" width="49%" alt="Health & Fatigue Wearable" /></a>
+  <a href="https://github.com/varunc-cyber/Smart-rescue-worker-safety-glove"><img src="assets/card-health.svg" width="49%" alt="Health & Fatigue Wearable" /></a>
   <a href="https://github.com/varunc-cyber"><img src="assets/card-laptop.svg" width="49%" alt="Work @ Eaze HRMS" /></a>
 </p>
 
