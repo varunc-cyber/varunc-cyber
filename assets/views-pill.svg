@@ -4,5 +4,5 @@
 <g transform="translate(26.8 18.5)"><path d="M-8 0 Q0 -7 8 0 Q0 7 -8 0Z" fill="none" stroke="#c4b5fd" stroke-width="1.6"/><circle r="2.4" fill="#c4b5fd"><animate attributeName="r" values="2.4;1.2;2.4" dur="3s" repeatCount="indefinite"/></circle></g>
 <text x="41.8" y="23.5" font-size="13.5" font-weight="600" fill="#e9e6ff">Views</text>
 <rect x="89.8" y="8" width="32.4" height="21" rx="10.5" fill="#8b5cf6"/>
-<text x="106.0" y="23.0" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">49</text>
+<text x="106.0" y="23.0" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">48</text>
 </svg>
